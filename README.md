@@ -1,10 +1,10 @@
-# ffmpeg Command Builder
+# Media Command by Task
 
 Task-first ffmpeg helper. Instead of digging through documentation, pick what you want to do (compress a video, make a GIF, trim a clip, extract the audio) and get the exact command, with every flag explained in plain language and honest warnings where they matter.
 
 One HTML file, no external dependencies, works offline.
 
-**Live demo:** https://0xelitesystem.github.io/ffmpeg-command-builder/
+**Live demo:** https://0xelitesystem.github.io/media-command-by-task/
 
 ## Use
 
@@ -42,8 +42,8 @@ Everything runs client-side in your browser. File names and values you type neve
 ## Run locally
 
 ```bash
-git clone https://github.com/0xelitesystem/ffmpeg-command-builder
-cd ffmpeg-command-builder
+git clone https://github.com/0xelitesystem/media-command-by-task
+cd media-command-by-task
 ```
 
 Then open `index.html` in any modern browser. Or serve the folder with `python -m http.server 8000` and visit http://localhost:8000.
